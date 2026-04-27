@@ -1,0 +1,56 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{fancyhdr}
+\usepackage{fontawesome}
+\usepackage{parskip}
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+\setlength{\parskip}{10pt}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+{\large\textbf{Rohit Bind}}\\[2pt]
+\small
+\href{mailto:rohitbind013@gmail.com}{\faEnvelope\ rohitbind013@gmail.com} \quad
++91-8542839557 \quad
+\href{https://www.linkedin.com/in/rohit-bind-b625a0249}{\faLinkedin\ linkedin.com/in/rohit-bind-b625a0249} \quad
+\href{https://github.com/RohitBind123}{\faGithub\ github.com/RohitBind123}
+
+\normalsize
+
+April 27, 2026
+
+Hiring Team\\
+Eigen Labs
+
+Dear Hiring Team,
+
+I am writing to apply for the Agentic AI Engineer role at Eigen Labs. I will lead with evidence, since that is what you asked for.
+
+At Swarmlens, I engineered a production AI chat system built around a multi-round ReAct agent loop (UNDERSTAND, ACT, OBSERVE, SYNTHESIZE) with 13 custom function tools and live Google Search grounding. That is the agent runtime problem: planning the right tool call, executing it, observing the result, and deciding whether to continue or synthesize. I built and shipped this end-to-end in production, not as a prototype.
+
+Reliability and cost-awareness were first-class concerns throughout. I built a 3-tier LLM fallback chain with a 15-second asyncio timeout and \texttt{db.rollback()} to recover from partial transaction states on failure. For observability, I designed a per-turn timing dictionary persisted to JSONB tracking 8 metrics per message, enabling SQL P95 latency queries across production conversations. On the cost side, I reduced the system prompt 68\% from 4,200 to 1,339 tokens via XML-tag restructuring, eliminated a 5,922ms follow-up API call via inline extraction, and cut end-to-end response latency 80\% from 70 seconds to 14 seconds, including a 46\% cut from tuning MAX\_FUNCTION\_ROUNDS from 5 to 3, all backed by production timing data.
+
+The infrastructure matched the same rigour: a Redis cache-aside layer achieving a 326x speedup on tool lookups (12,474ms to 38ms) with fail-open design, atomic Redis credit reservation using idempotent refunds, a 7-event SSE streaming schema, and GraphRAG context injection via Google Cloud Spanner Graph for knowledge-aware responses.
+
+What draws me to Eigen Labs specifically is the EigenCloud trust layer. The hardest unsolved problem in production agent systems is auditability. You cannot cryptographically verify what an agent decided at each step, which makes debugging failures and building user trust nearly impossible. Verifiable agent execution is the right architectural answer, and I want to build that infrastructure with your team.
+
+I am a recent BITS Pilani graduate with a year of production AI engineering experience, fully remote from India with US Eastern overlap available in my morning hours and open to EOR arrangements. I would welcome the opportunity to discuss how my background aligns with what you are building.
+
+Sincerely,
+
+Rohit Bind
+
+\end{document}

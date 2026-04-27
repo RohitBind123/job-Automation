@@ -1,0 +1,19 @@
+Rohit Bind
+rohitbind013@gmail.com | +91-8542839557
+linkedin.com/in/rohit-bind-b625a0249 | github.com/RohitBind123
+
+Agentic AI Engineer — Eigen Labs
+
+---
+
+I'll lead with evidence, since that's what you asked for.
+
+At Swarmlens, I owned the full agent runtime for a 5-stage autonomous pipeline processing 30K+ drilling well records. Planning, tool use, memory (ChromaDB with basin-aware filtering), multi-agent coordination (5 specialized agents), and state management (reflection loops that triggered deep search when confidence was insufficient) — I built and shipped all of it. The pipeline reduced well planning time from weeks to minutes and cut costs 40% through parallel execution, batch synthesis, and token budget management. Zero human intervention in the core loop.
+
+That 40% cost reduction wasn't an accident. Every architectural decision at Swarmlens was evaluated for cost impact — which is exactly the "make agents cheap" problem you describe. I also built the observability layer: an LLM-judge evaluation framework measuring precision, recall, and F1 against expert ground truth, so we could quantify agent performance in production rather than guess. At Satsure, I scaled a different dimension — vectorizing 400K+ records into a GPU Weaviate cluster, cutting query latency from hours to minutes through hybrid BM25 + vector + cross-encoder reranking.
+
+What draws me to Eigen Labs specifically is the EigenCloud trust layer. The hardest unsolved problem I've hit building agents is auditability — you can't verify what an agent actually did at each decision step, which makes debugging failures and building user trust nearly impossible. Verifiable, cryptographically-backed agent execution is the right architectural answer to that. I want to build that infrastructure.
+
+I'm a recent BITS Pilani graduate with roughly a year of production AI experience. You said evidence over years — my pipeline is the evidence. I'm fully remote from India, comfortable with US Eastern overlap in my morning hours, and open to EOR arrangements.
+
+— Rohit Bind

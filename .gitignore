@@ -1,0 +1,13 @@
+node_modules/
+.env
+.DS_Store
+*.mov
+*.mp4
+bun.lock
+.claude/settings.local.json
+.resolved-prompt-*
+.update-lock
+.update-dismissed
+batch/logs/*
+batch/batch-state.tsv
+batch/batch-input.tsv
